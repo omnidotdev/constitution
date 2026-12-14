@@ -6,6 +6,8 @@ These are the non-negotiable commitments that govern every decision within the O
 
 Source code is open unless there is an extraordinary, documented reason for it not to be. Openness is the default; closure requires justification, not the other way around. Proprietary components must never create dependencies that trap users.
 
+Developer tooling (libraries, SDKs, command-line tools, specifications, and design systems) is always open source. Consumer and creator products may be closed source when the reason is documented, provided they remain free to use on a free plan, honor User Sovereignty and every right in the Bill of Rights, and never close code that was already released under an open license.
+
 ## II. User Sovereignty
 
 Users own their data, their identity, and their workflows. No Omni product may hold user data hostage, impose artificial switching costs, or degrade functionality to prevent departure. Every user has the right to leave and take everything with them.
